@@ -1,23 +1,44 @@
+
 # Hi, I'm Semih 👋
 
-I'm an Informatics student at RWTH Aachen
-interested in the intersection of technology,
-AI and business.
+Computer Science student at RWTH Aachen University,
+interested in AI, software engineering, data analytics
+and digital products.
+
+## Featured Project
+
+### AI Support Ticket Triage System
+
+An AI-assisted support operations application
+combining structured LLM outputs with deterministic
+business rules.
+
+- Multi-label ticket classification
+- Rule-based prioritization
+- SQLite persistence and schema migration
+- Interactive analytics dashboard
+- 18 automated tests
+
+**Tech stack:** Python, Gemini API, Pydantic,
+SQLite, Streamlit, Pytest
+
+[Explore the project](https://github.com/SemSen2/semih-sen-portfolio/tree/main/project-01-ai-ticket-triage)
 
 ## Areas of Interest
 
-- AI-powered process automation
+- AI & Process Automation
 - Data Analytics & Business Intelligence
-- Python and SQL
+- Software Engineering
 - Technical Product Management
 
-## Currently Working On
+## Next Project
 
-- AI-assisted customer support automation
-- SaaS analytics and customer retention analysis
+SaaS Analytics & Customer Retention Dashboard
 
-## My Approach
+## Development Approach
 
-I enjoy combining analytical thinking,
-technical problem-solving and AI-assisted
-development to build practical solutions.
+AI-assisted development with a focus on understanding
+architecture, business logic, testing and iterative
+improvement.
+
+[View my portfolio](https://github.com/SemSen2/semih-sen-portfolio)
